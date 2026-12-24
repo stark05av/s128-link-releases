@@ -1,8 +1,8 @@
-version: 0.1.0
-build: 507
-zip: https://github.com/stark05av/s128-link-releases/releases/download/v0.1.0-507/S128-Link.zip
-sha256: d341880fdfa1c8b4cd2a06ccbe102c4f2667c8967e7b5298db9d9c0cc618ac27
-size: 378655
+version: 0.1.1
+build: 513
+zip: https://github.com/stark05av/s128-link-releases/releases/download/v0.1.1-513/S128-Link.zip
+sha256: 0543bae0591d677b1cbe3a3b58f03fb5615d5cdb86a45cadea539c80a8028cd5
+size: 378666
 macos: 14.0
 chip: any
-notes: The first version: hear your mix, and play into the mixer from your music app.
+notes: A test of updating by itself. Nothing else has changed.
