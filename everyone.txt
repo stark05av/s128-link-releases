@@ -1,0 +1,8 @@
+version: 0.1.2
+build: 663
+zip: https://github.com/stark05av/s128-link-releases/releases/download/v0.1.2-663/S128-Link.zip
+sha256: b4cffd06025c36e36c3e0e944bdd63f5901c1808ccfb8931f7d2ccc1d92b119f
+size: 387207
+macos: 14.0
+chip: any
+notes: Your sound now stays on the network cable, even when Wi-Fi is on. The audio device is new, so your Mac asks for its password once.
